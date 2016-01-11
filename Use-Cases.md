@@ -1,6 +1,6 @@
 # Use Cases
 
-## Person Binds "Fred" as `firstName`
+## Person Binds `Fred` as `firstName`
 
 * The person creates a `NameValue` with a value of `Fred`.  It is atomic.
 * The person creates a `Name` with that `NameValue`.  By doing this, he establishes ownership of the `Name`, but that ownership is not typed in any way.
